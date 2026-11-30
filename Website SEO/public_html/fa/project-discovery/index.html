@@ -2046,7 +2046,8 @@ function head(eyebrow, h, p){
   return `<div class="step-head"><div class="eyebrow"><span class="ast" aria-hidden="true">✼</span><span>${esc(eyebrow)}</span></div><h1 tabindex="-1"><span class="wipe"><span>${esc(h)}</span></span></h1>${p ? `<p class="lede">${esc(p)}</p>` : ""}</div>`;
 }
 const arrow = '<span class="arr" aria-hidden="true">→</span>', arrowB = '<span class="arr back" aria-hidden="true">→</span>';
-const shareLink = () => SITE + "/" + S.lang + "/project-discovery/" + (AGENT_NAME ? "?ref=" + encodeURIComponent(AGENT_NAME) : "");
+/* Always the plain link: prospects never see an agent's name in it. */
+const shareLink = () => SITE + "/" + S.lang + "/project-discovery/";
 function renderWelcome(){
   const ps = [CORE.business.t, CORE.why.t, CORE.needs.t, UI.modPart, CORE.working.t, CORE.money.t];
   return head(PREPARED ? tr(UI.prepared)(PREPARED) : tr(UI.eyebrow), tr(UI.h1), tr(UI.lede)) + `<div class="welcome-body">

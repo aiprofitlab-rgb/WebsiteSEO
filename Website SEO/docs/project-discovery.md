@@ -11,8 +11,8 @@ a client's bookings and social, and `/en/onboarding/` is for a Smart Storefront 
 
 | Who fills it in | Link |
 |---|---|
-| The agent, with the prospect | `https://aiprofitlab.io/en/project-discovery/?by=Ahmed` |
-| The prospect alone | `https://aiprofitlab.io/en/project-discovery/?ref=Ahmed` |
+| The agent, with the prospect | `https://aiprofitlab.io/en/project-discovery/?by` |
+| The prospect alone | `https://aiprofitlab.io/en/project-discovery/` |
 
 Use `/ar/project-discovery/` or `/fa/project-discovery/` to start in Arabic or Persian. The page
 also has a language switch. The proposal guide is always in English, with the follow-up message
