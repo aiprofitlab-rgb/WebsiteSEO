@@ -56,6 +56,12 @@ This queue tracks remaining articles to be generated, illustrated, and published
 | 100 | Cluster 6: Technical Implementation & Integrations | Best WhatsApp Business Description Ideas for Oman SMEs | أفضل وصف لملف واتساب بزنس لشركات سلطنة عمان | Published | 2026-11-28 | [2026-11-28-best-whatsapp-business-description-ideas-for-oman-smes](https://aiprofitlab.io/blog/en/2026-11-28-best-whatsapp-business-description-ideas-for-oman-smes/) |
 | 101 | Cluster 5: Executive Strategy, Vision 2040 & ROI | Chatbot Advantages and Disadvantages for Oman Businesses | مميزات وعيوب الشات بوت: دليل أصحاب الأعمال في عمان | Published | 2026-11-29 | [2026-11-29-chatbot-advantages-and-disadvantages-for-oman-businesses](https://aiprofitlab.io/blog/en/2026-11-29-chatbot-advantages-and-disadvantages-for-oman-businesses/) |
 | 102 | Cluster 3: Autonomous AI Agents | AI Agent Skills Every Oman Business Workflow Needs | مهارات وكلاء الذكاء الاصطناعي التي تحتاجها شركات عمان | Pending | - | - |
+| 103 | Cluster 6: Technical Implementation & Integrations | Copilot AI for Oman Offices: Excel, Email, and Data Safety | كوبايلت ذكاء اصطناعي لمكاتب عمان: الإكسل والبريد وأمان البيانات | Pending | - | - |
+| 104 | Cluster 3: Autonomous AI Agents | Manus AI Agent for Oman Offices: Practical Uses and Limits | وكيل مانوس (Manus AI) لمكاتب عمان: الاستخدامات العملية والحدود | Pending | - | - |
+| 105 | Cluster 4: Industry-Specific AI Applications | Inventory Management Meaning: Stock Basics for Oman Firms | ما معنى إدارة المخزون؟ أساسيات ضبط البضائع لشركات عمان | Pending | - | - |
+| 106 | Cluster 6: Technical Implementation & Integrations | Odoo Inventory Management Setup for Oman Trading Companies | إعداد إدارة المخزون في أودو لشركات التجارة والتوزيع في عمان | Pending | - | - |
+| 107 | Cluster 3: Autonomous AI Agents | ChatGPT Agent for Oman Teams: Office Tasks and Limits | وكيل ChatGPT لفرق العمل في عمان: المهام المكتبية والحدود | Pending | - | - |
+| 108 | Cluster 4: Industry-Specific AI Applications | Ecommerce Website Design Company Guide for Oman Retailers | دليل اختيار شركة تصميم متجر إلكتروني لتجار التجزئة في عمان | Pending | - | - |
 
 ---
 
