@@ -1,0 +1,78 @@
+<header class="top">
+  <div class="wrap">
+    <a class="home" href="{{HOME}}" aria-label="{{HOME_ARIA}}" data-home-en="/" data-home-ar="/ar/" data-home-fa="/"
+       data-aria-en="{{HOME_ARIA_EN}}" data-aria-ar="{{HOME_ARIA_AR}}" data-aria-fa="AI Profit Lab — صفحه‌ی اصلی">
+      <img class="logo logo-light" alt="AI Profit Lab" src="/assets/brand/wordmark-primary.svg" width="152" height="26">
+      <img class="logo logo-dark" alt="AI Profit Lab" src="/assets/brand/wordmark-reversed.svg" width="152" height="26">
+    </a>
+    <nav class="prog" aria-label="Progress">
+      <div class="row"><b id="progT"></b><span class="left" id="progL"></span></div>
+      <div class="segs" id="segs"></div>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="ar" aria-pressed="false" lang="ar">العربية</button>
+      <button type="button" data-lang="fa" aria-pressed="false" lang="fa">فارسی</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="shell">
+    <main id="main">
+      <noscript><div class="nojs">{{NOSCRIPT}}</div></noscript>
+      <form id="form" novalidate autocomplete="on"></form>
+    </main>
+    <aside class="side" id="side" aria-live="off">
+      <div id="sideSheet"></div>
+      <p class="side-note" id="sideNote"></p>
+    </aside>
+  </div>
+</div>
+
+<!-- Phones: Back / the scope so far / Continue, always under the thumb. -->
+<div class="dock" id="dock">
+  <button type="button" class="ib" data-nav="back" id="dockBack"><span class="arr back" aria-hidden="true">→</span></button>
+  <button type="button" class="peek" id="peek" aria-haspopup="dialog"><span class="t" id="peekT"></span><span class="p" id="peekP" dir="ltr"></span></button>
+  <button type="button" class="btn btn-primary" data-nav="next" id="dockNext"></button>
+</div>
+<dialog class="drawer" id="drawer" aria-labelledby="drawerT">
+  <div class="scrim" data-close></div>
+  <div class="panel">
+    <div class="grab"><span class="sr" id="drawerT"></span><button type="button" class="close" data-close id="drawerClose"></button></div>
+    <div id="drawerSheet"></div>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap">
+    <!-- CHROME["en"/"ar"]["legal"] from tools/v4/kit.py, and the Persian one from the growth
+         discovery builder. Never retype them here. -->
+    <p class="legal" lang="en" dir="ltr" data-only="en"{{HIDE_EN}}>
+      {{LEGAL_EN}}
+    </p>
+    <p class="legal" lang="ar" dir="rtl" data-only="ar"{{HIDE_AR}}>
+      {{LEGAL_AR}}
+    </p>
+    <p class="legal" lang="fa" dir="rtl" data-only="fa"{{HIDE_FA}}>
+      {{LEGAL_FA}}
+    </p>
+    <span dir="ltr">aiprofitlab.io · hello@aiprofitlab.io</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="print"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
+(function(){
+"use strict";
+const PRICES = {{PRICES}};
+{{QUESTIONS_JS}}
+{{UI_JS}}
+{{FA_JS}}
+{{GUIDE_JS}}
+{{APP_JS}}
+})();
+</script>
