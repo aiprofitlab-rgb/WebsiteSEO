@@ -62,6 +62,12 @@ This queue tracks remaining articles to be generated, illustrated, and published
 | 106 | Cluster 6: Technical Implementation & Integrations | Odoo Inventory Management Setup for Oman Trading Companies | إعداد إدارة المخزون في أودو لشركات التجارة والتوزيع في عمان | Published | 2026-12-05 | [2026-12-05-odoo-inventory-management-setup-for-oman-trading-companies](https://aiprofitlab.io/blog/en/2026-12-05-odoo-inventory-management-setup-for-oman-trading-companies/) |
 | 107 | Cluster 3: Autonomous AI Agents | ChatGPT Agent for Oman Teams: Office Tasks and Limits | وكيل ChatGPT لفرق العمل في عمان: المهام المكتبية والحدود | Published | 2026-12-06 | [2026-12-06-chatgpt-agent-for-oman-teams-office-tasks-and-limits](https://aiprofitlab.io/blog/en/2026-12-06-chatgpt-agent-for-oman-teams-office-tasks-and-limits/) |
 | 108 | Cluster 4: Industry-Specific AI Applications | Ecommerce Website Design Company Guide for Oman Retailers | دليل اختيار شركة تصميم متجر إلكتروني لتجار التجزئة في عمان | Pending | - | - |
+| 109 | Cluster 6: Technical Implementation & Integrations | Best SEO Tool for Oman Websites: How to Pick One | أفضل أداة سيو لمواقع الشركات في عمان: كيف تختارها | Pending | - | - |
+| 110 | Cluster 6: Technical Implementation & Integrations | Choosing a Website Design Company in Oman: What to Check | اختيار شركة تصميم مواقع في عمان: نقاط مهمة قبل التعاقد | Pending | - | - |
+| 111 | Cluster 5: Executive Strategy, Vision 2040 & ROI | Using AI for a Business Plan in Oman: Practical Limits | الذكاء الاصطناعي لكتابة خطة العمل في عمان: ما ينجح وما يفشل | Pending | - | - |
+| 112 | Cluster 4: Industry-Specific AI Applications | Best Chatbot Examples for Oman Shops and Service Firms | أفضل أمثلة الشات بوت للشركات والمتاجر في عمان | Pending | - | - |
+| 113 | Cluster 6: Technical Implementation & Integrations | Website Design Questionnaire for Oman Business Owners | استبيان تصميم موقع إلكتروني لأصحاب الأعمال في عمان | Pending | - | - |
+| 114 | Cluster 4: Industry-Specific AI Applications | Asset Inventory Management for Oman Equipment and Fleets | إدارة جرد الأصول والمعدات والمركبات للشركات في عمان | Pending | - | - |
 
 ---
 
