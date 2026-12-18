@@ -67,7 +67,11 @@ This queue tracks remaining articles to be generated, illustrated, and published
 | 111 | Cluster 5: Executive Strategy, Vision 2040 & ROI | Using AI for a Business Plan in Oman: Practical Limits | الذكاء الاصطناعي لكتابة خطة العمل في عمان: ما ينجح وما يفشل | Published (temp image) | 2026-12-13 | [2026-12-13-using-ai-for-a-business-plan-in-oman-practical-limits](https://aiprofitlab.io/blog/en/2026-12-13-using-ai-for-a-business-plan-in-oman-practical-limits/) |
 | 112 | Cluster 4: Industry-Specific AI Applications | Best Chatbot Examples for Oman Shops and Service Firms | أفضل أمثلة الشات بوت للشركات والمتاجر في عمان | Published (temp image) | 2026-12-16 | [2026-12-16-best-chatbot-examples-for-oman-shops-and-service-firms](https://aiprofitlab.io/blog/en/2026-12-16-best-chatbot-examples-for-oman-shops-and-service-firms/) |
 | 113 | Cluster 6: Technical Implementation & Integrations | Website Design Questionnaire for Oman Business Owners | استبيان تصميم موقع إلكتروني لأصحاب الأعمال في عمان | Published (temp image) | 2026-12-17 | [2026-12-17-website-design-questionnaire-for-oman-business-owners](https://aiprofitlab.io/blog/en/2026-12-17-website-design-questionnaire-for-oman-business-owners/) |
-| 114 | Cluster 4: Industry-Specific AI Applications | Asset Inventory Management for Oman Equipment and Fleets | إدارة جرد الأصول والمعدات والمركبات للشركات في عمان | Pending | - | - |
+| 114 | Cluster 4: Industry-Specific AI Applications | Asset Inventory Management for Oman Equipment and Fleets | إدارة جرد الأصول والمعدات والمركبات للشركات في عمان | Published (temp image) | 2026-12-18 | [2026-12-18-asset-inventory-management-for-oman-equipment-and-fleets](https://aiprofitlab.io/blog/en/2026-12-18-asset-inventory-management-for-oman-equipment-and-fleets/) |
+| 115 | Cluster 6: Technical Implementation & Integrations | Claude Code for Oman Businesses: Internal Tool Guide | أداة Claude Code للشركات في عمان: دليل أتمتة العمليات | Pending | - | - |
+| 116 | Cluster 3: Autonomous AI Agents | Gemini AI Agent for Oman Offices: Workflow Guide 2026 | وكيل Gemini AI للشركات في عمان: دليل أتمتة المهام 2026 | Pending | - | - |
+| 117 | Cluster 3: Autonomous AI Agents | WhatsApp AI Agent Setup for Oman Customer Inquiries | إعداد وكيل WhatsApp AI Agent لخدمة العملاء في عمان | Pending | - | - |
+| 118 | Cluster 6: Technical Implementation & Integrations | Business Process Automation Tools for Oman SMEs: Guide | أدوات أتمتة العمليات التجارية للشركات في عمان | Pending | - | - |
 
 ---
 
