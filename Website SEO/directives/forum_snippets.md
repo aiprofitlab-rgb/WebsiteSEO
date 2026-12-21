@@ -391,3 +391,9 @@ One per published article (skill Step 8), newest last. Paste into GCC business f
 **EN:** Omani IT teams facing software delivery backlogs can use Anthropic's Claude Code CLI to accelerate internal tool development. In an illustrative database scripting task, assisted terminal workflows can cut a 16-hour project down to approximately 4 hours while maintaining local compliance under Omani PDPL. Developers inspect repositories and build integrations directly in the command prompt. Read the full technical guide at https://aiprofitlab.io/blog/en/2026-12-19-claude-code-for-oman-businesses-internal-tool-guide/
 
 **AR:** تواجه الفرق البرمجية في سلطنة عمان ضغوطاً متزايدة لتسليم الأدوات الداخلية؛ وهنا تبرز أداة Claude Code عبر سطر الأوامر لتسريع التطوير. في سيناريو عملي، يمكن اختصار 16 ساعة لكتابة سكربت لقواعد البيانات إلى 4 ساعات تقريباً، مع الامتثال التام لضوابط قانون حماية البيانات الشخصية العماني. اقرأ التفاصيل الفنية كاملة عبر الرابط: https://aiprofitlab.io/blog/ar/2026-12-19-claude-code-for-oman-businesses-internal-tool-guide/
+
+## 2026-12-21 — Gemini AI Agent for Oman Offices: Workflow Guide 2026
+
+**EN:** Manual data entry from bilingual invoices and commercial filings drains office hours across Muscat. When processing 400 monthly invoices takes 100 manual administrative hours, an automated Gemini agent can reduce processing time to seconds. Our workflow guide outlines architecture patterns, PDPL compliance considerations, and practical steps: https://aiprofitlab.io/blog/en/2026-12-21-gemini-ai-agent-for-oman-offices-workflow-guide-2026/
+
+**AR:** يستهلك إدخال البيانات يدوياً من الفواتير ثنائية اللغة وقتاً ثميناً للشركات في مسقط؛ حيث يتطلب تدقيق 400 فاتورة شهرياً نحو 100 ساعة عمل يدوي. عبر وكيل Gemini مؤتمت، تنخفض المعالجة إلى ثوانٍ معدودة بتكلفة هامشية. يوضح دليلنا خطوات الربط المعماري والامتثال لقانون حماية البيانات: https://aiprofitlab.io/blog/ar/2026-12-21-gemini-ai-agent-for-oman-offices-workflow-guide-2026/
