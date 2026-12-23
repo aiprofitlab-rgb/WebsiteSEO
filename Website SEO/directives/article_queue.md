@@ -71,7 +71,11 @@ This queue tracks remaining articles to be generated, illustrated, and published
 | 115 | Cluster 6: Technical Implementation & Integrations | Claude Code for Oman Businesses: Internal Tool Guide | أداة Claude Code للشركات في عمان: دليل أتمتة العمليات | Published | 2026-12-19 | [2026-12-19-claude-code-for-oman-businesses-internal-tool-guide](https://aiprofitlab.io/blog/en/2026-12-19-claude-code-for-oman-businesses-internal-tool-guide/) |
 | 116 | Cluster 3: Autonomous AI Agents | Gemini AI Agent for Oman Offices: Workflow Guide 2026 | وكيل Gemini AI للشركات في عمان: دليل أتمتة المهام 2026 | Published | 2026-12-21 | [2026-12-21-gemini-ai-agent-for-oman-offices-workflow-guide-2026](https://aiprofitlab.io/blog/en/2026-12-21-gemini-ai-agent-for-oman-offices-workflow-guide-2026/) |
 | 117 | Cluster 3: Autonomous AI Agents | WhatsApp AI Agent Setup for Oman Customer Inquiries | إعداد وكيل WhatsApp AI Agent لخدمة العملاء في عمان | Published | 2026-12-22 | [2026-12-22-whatsapp-ai-agent-setup-for-oman-customer-inquiries](https://aiprofitlab.io/blog/en/2026-12-22-whatsapp-ai-agent-setup-for-oman-customer-inquiries/) |
-| 118 | Cluster 6: Technical Implementation & Integrations | Business Process Automation Tools for Oman SMEs: Guide | أدوات أتمتة العمليات التجارية للشركات في عمان | Pending | - | - |
+| 118 | Cluster 6: Technical Implementation & Integrations | Business Process Automation Tools for Oman SMEs: Guide | أدوات أتمتة العمليات التجارية للشركات في عمان | Published (temp image) | 2026-12-23 | [2026-12-23-business-process-automation-tools-for-oman-smes-guide](https://aiprofitlab.io/blog/en/2026-12-23-business-process-automation-tools-for-oman-smes-guide/) |
+| 119 | Cluster 6: Technical Implementation & Integrations | Website Design & Development Services in Muscat (2026) | خدمات تصميم وتطوير المواقع الإلكترونية في مسقط 2026 | Pending | - | - |
+| 120 | Cluster 3: Autonomous AI Agents | How to Deploy an n8n AI Agent for GCC Business Workflows | كيفية إنشاء وكيل ذكاء اصطناعي باستخدام n8n للشركات | Pending | - | - |
+| 121 | Cluster 3: Autonomous AI Agents | Best AI Agent Platforms for GCC Business Teams in 2026 | أفضل منصات وكلاء الذكاء الاصطناعي للشركات في الخليج 2026 | Pending | - | - |
+| 122 | Cluster 3: Autonomous AI Agents | Free AI Agent Tools for Oman SMEs: Benefits and Risks | أدوات وكلاء الذكاء الاصطناعي المجانية للشركات في عمان | Pending | - | - |
 
 ---
 
