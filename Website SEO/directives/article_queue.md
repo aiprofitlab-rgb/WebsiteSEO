@@ -76,6 +76,11 @@ This queue tracks remaining articles to be generated, illustrated, and published
 | 120 | Cluster 3: Autonomous AI Agents | How to Deploy an n8n AI Agent for GCC Business Workflows | كيفية إنشاء وكيل ذكاء اصطناعي باستخدام n8n للشركات | Published | 2026-12-25 | [2026-12-25-how-to-deploy-an-n8n-ai-agent-for-gcc-business-workflows](https://aiprofitlab.io/blog/en/2026-12-25-how-to-deploy-an-n8n-ai-agent-for-gcc-business-workflows/) |
 | 121 | Cluster 3: Autonomous AI Agents | Best AI Agent Platforms for GCC Business Teams in 2026 | أفضل منصات وكلاء الذكاء الاصطناعي للشركات في الخليج 2026 | Published | 2026-12-29 | [2026-12-29-best-ai-agent-platforms-for-gcc-business-teams-in-2026](https://aiprofitlab.io/blog/en/2026-12-29-best-ai-agent-platforms-for-gcc-business-teams-in-2026/) |
 | 122 | Cluster 3: Autonomous AI Agents | Free AI Agent Tools for Oman SMEs: Benefits and Risks | أدوات وكلاء الذكاء الاصطناعي المجانية للشركات في عمان | Pending | - | - |
+| 123 | Cluster 6: Technical Implementation & Integrations | WhatsApp Business App Setup for Oman Shops and Offices | إعداد تطبيق واتساب للأعمال للمتاجر والمكاتب في عُمان | Pending | - | - |
+| 124 | Cluster 5: Executive Strategy, Vision 2040 & ROI | DeepSeek for Oman Businesses: Office Uses and Data Risks | DeepSeek للشركات في عُمان: الاستخدامات اليومية ومخاطر البيانات | Pending | - | - |
+| 125 | Cluster 3: Autonomous AI Agents | AI Sales Agent for Oman SMEs: Follow-Up, Setup, and Limits | وكيل المبيعات بالذكاء الاصطناعي للشركات الصغيرة في عُمان | Pending | - | - |
+| 126 | Cluster 3: Autonomous AI Agents | OpenClaw AI Agent for Oman Teams: Local Setup and Privacy | وكيل OpenClaw للذكاء الاصطناعي: التشغيل المحلي وحماية البيانات | Pending | - | - |
+| 127 | Cluster 6: Technical Implementation & Integrations | Claude Design for Oman Teams: Decks, Mockups, and Limits | أداة Claude Design لفرق العمل في عُمان: العروض والنماذج | Pending | - | - |
 
 ---
 
